@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Colabor.ia · Pedro, prazer!</title>
+<meta name="description" content="Um colaborador de inteligência artificial no computador da sua empresa. Você pede, de perto ou pelo celular, e ele faz.">
+<meta name="theme-color" content="#0B0E14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Colabor.ia · Um colaborador de IA no computador da sua empresa">
+<meta property="og:description" content="Você pede, de perto ou pelo celular, e ele faz: planilha, relatório, documento, sites e sistemas. Toque e veja no seu ramo.">
+<meta property="og:url" content="https://phedroluccas15-del.github.io/colaboria/g4/">
+<meta property="og:image" content="https://phedroluccas15-del.github.io/colaboria/colaboria-demo-capa.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238B7BFF'/%3E%3Cstop offset='.55' stop-color='%234F8DF8'/%3E%3Cstop offset='1' stop-color='%2322D3B0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='%230B0E14'/%3E%3Cpath d='M 322 168 A 124 124 0 1 0 322 344' fill='none' stroke='url(%23g)' stroke-width='66' stroke-linecap='round'/%3E%3Ccircle cx='376' cy='256' r='34' fill='%23FFE27A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B0E14;--bg2:#10141D;--sup:#151A26;--sup2:#1B2131;--borda:#262D40;--ink:#E9ECF5;--sub:#9AA3BA;--fraco:#6B748B;--l:#8B7BFF;--a:#4F8DF8;--v:#22D3B0;--y:#FFE27A;--grad:linear-gradient(120deg,#8B7BFF,#4F8DF8 55%,#22D3B0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:"Hanken Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-weight:300;font-size:clamp(36px,6vw,68px)}
+h2{font-weight:400;font-size:clamp(28px,4.2vw,46px)}
+h3{font-weight:600;font-size:18px;line-height:1.25}
+p{margin:0}
+em.g{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.band{padding:clamp(56px,8vw,110px) max(5vw,18px)}
+.wrap{max-width:1120px;margin:0 auto}
+.kick{font:600 12.5px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--v);margin-bottom:14px;display:block}
+.lead{color:var(--sub);font-size:clamp(16px,1.7vw,19px);max-width:36em;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:14px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn.pri{background:var(--ink);color:#0B0E14}
+.btn.pri:hover{transform:translateY(-2px);background:#fff}
+.btn.sec{background:transparent;border:1px solid var(--borda);color:var(--ink)}
+.btn svg{width:19px;height:19px}
+/* fundo vivo */
+#luz{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(600px circle at var(--mx,70%) var(--my,10%),#4F8DF81c,transparent 60%)}
+main{position:relative;z-index:1}
+/* topo */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;position:relative;padding-top:40px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 50% at 80% 15%,#8B7BFF22,transparent 70%),radial-gradient(45% 45% at 10% 80%,#22D3B014,transparent 70%);pointer-events:none}
+.marca{display:flex;align-items:center;gap:10px;font:600 22px "Hanken Grotesk";letter-spacing:-.02em;margin-bottom:clamp(28px,5vw,56px)}
+.marca svg{width:34px;height:34px}
+.marca em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ola{display:inline-flex;align-items:center;gap:12px;background:var(--sup);border:1px solid var(--borda);border-radius:99px;padding:6px 16px 6px 6px;font-size:14.5px;color:var(--sub);margin-bottom:22px}
+.ola .av{width:34px;height:34px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font:700 15px "Hanken Grotesk";color:#0B0E14}
+.ola b{color:var(--ink);font-weight:600}
+.hero h1 .troca{display:inline-block;min-width:6ch;color:var(--y);border-right:3px solid var(--y);padding-right:4px;animation:pisca 1s steps(1) infinite}
+@keyframes pisca{50%{border-color:transparent}}
+.acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.desce{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:var(--fraco);font-size:13px;display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none}
+.desce i{width:22px;height:34px;border:1.5px solid var(--fraco);border-radius:12px;position:relative}
+.desce i::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;border-radius:3px;background:var(--ink);transform:translateX(-50%);animation:rola 1.6s infinite}
+@keyframes rola{60%{transform:translate(-50%,9px);opacity:0}}
+/* simulador */
+.ramos{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 22px}
+.ramo{border:1px solid var(--borda);background:var(--sup);color:var(--sub);font:500 15px Inter;padding:11px 16px;border-radius:99px;cursor:pointer;display:flex;gap:8px;align-items:center;transition:all .2s}
+.ramo:hover{color:var(--ink)}
+.ramo[aria-pressed=true]{background:var(--ink);color:#0B0E14;border-color:var(--ink)}
+.palco{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:stretch}
+.cel{background:#0E1A14;border:1px solid #23362c;border-radius:32px;padding:10px;display:flex;flex-direction:column;height:520px;box-shadow:0 30px 90px -30px #22D3B040}
+.cel-top{display:flex;align-items:center;gap:10px;padding:8px 10px 12px;border-bottom:1px solid #ffffff10}
+.cel-top b{font-weight:600;font-size:14.5px;display:block}
+.cel-top small{font-size:12px;color:#8fb7a2}
+.ava{width:34px;height:34px;border-radius:50%;background:#1d3a2c;display:grid;place-items:center;font:600 13px Inter;color:#9fe0bf}
+.chat{flex:1;display:flex;flex-direction:column;gap:8px;padding:14px 6px 6px;overflow:hidden;justify-content:flex-end}
+.msg{max-width:90%;padding:8px 11px 6px;border-radius:12px;font-size:14px;line-height:1.45;white-space:pre-line;animation:entra .35s ease both}
+.msg small{display:block;text-align:right;font-size:10.5px;opacity:.6;margin-top:2px}
+.eu{align-self:flex-end;background:#145c3c;border-top-right-radius:4px}
+.ag{align-self:flex-start;background:#1c2621;border-top-left-radius:4px}
+.ag b{color:#9fe0bf}
+.digit{align-self:flex-start;background:#1c2621;border-radius:12px;padding:10px 14px;display:flex;gap:4px}
+.digit i{width:6px;height:6px;border-radius:50%;background:#8fb7a2;animation:pula 1s infinite}
+.digit i:nth-child(2){animation-delay:.15s}.digit i:nth-child(3){animation-delay:.3s}
+@keyframes entra{from{opacity:0;transform:translateY(6px)}}
+@keyframes pula{50%{transform:translateY(-3px);opacity:.5}}
+.pc{background:#0C0F16;border:1px solid var(--borda);border-radius:20px;display:flex;flex-direction:column;overflow:hidden;height:520px}
+.pc-barra{display:flex;align-items:center;gap:8px;padding:11px 14px;border-bottom:1px solid var(--borda);font-size:13px;color:var(--sub)}
+.pc-barra .pts{display:flex;gap:6px}.pc-barra .pts i{width:10px;height:10px;border-radius:50%;background:#2a3146}
+.pc-barra b{color:var(--ink);font-weight:500;margin-left:6px}
+.pc-corpo{flex:1;padding:22px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.pc-corpo h4{margin:0 0 4px;font:600 13px Inter;color:var(--sub)}
+.passo{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--fraco);transition:color .3s}
+.passo i{flex:0 0 20px;height:20px;border-radius:50%;border:1.5px solid #343c55;margin-top:2px;position:relative}
+.passo.ok{color:var(--ink)}
+.passo.ok i{border-color:var(--v);background:var(--v)}
+.passo.ok i::after{content:"";position:absolute;left:6px;top:2px;width:4px;height:9px;border:solid #0B0E14;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.passo.vai{color:var(--ink)}
+.passo.vai i{border-color:var(--a);border-top-color:transparent;animation:gira .8s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.entrega{margin-top:auto;border:1px solid #22D3B055;background:#22D3B00f;border-radius:14px;padding:14px 16px;font-size:14px;opacity:0;transform:translateY(8px);transition:all .4s}
+.entrega.on{opacity:1;transform:none}
+.entrega b{display:block;color:var(--v);font:600 12.5px Inter;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.entrega span{overflow-wrap:anywhere}
+.tempo{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:13px;color:var(--fraco);gap:12px;flex-wrap:wrap}
+.tempo button{background:none;border:1px solid var(--borda);color:var(--sub);border-radius:99px;padding:7px 14px;font:500 13px Inter;cursor:pointer}
+/* escada */
+.niveis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.nivel{background:var(--sup);border:1px solid var(--borda);border-radius:22px;padding:24px;cursor:pointer;transition:transform .25s,border-color .25s;position:relative;overflow:hidden}
+.nivel:hover{transform:translateY(-4px);border-color:#3a4360}
+.nivel .med{display:flex;gap:5px;margin-bottom:16px}.nivel .med i{width:26px;height:6px;border-radius:3px;background:#2a3146}.nivel .med i.on{background:var(--grad)}
+.nivel p.r{color:var(--sub);font-size:14.5px;margin-top:8px}
+.nivel ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px;max-height:0;overflow:hidden;transition:max-height .5s ease}
+.nivel.aberto ul{max-height:400px}
+.nivel li{font-size:14.5px;background:var(--bg2);border:1px solid var(--borda);border-radius:10px;padding:9px 12px}
+.nivel li::before{content:"“";color:var(--v);font-weight:700;margin-right:2px}
+.nivel li::after{content:"”";color:var(--v);font-weight:700}
+.nivel .mais{font-size:13px;color:var(--fraco);margin-top:14px;display:block}
+.nivel.aberto .mais{display:none}
+/* calculadora */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.calc-cx{background:var(--sup);border:1px solid var(--borda);border-radius:24px;padding:clamp(22px,3vw,34px)}
+.calc-cx label{font-size:15px;color:var(--sub);display:block}
+.calc-cx output{display:block;font:300 clamp(46px,7vw,72px)/1 "Hanken Grotesk";margin:14px 0 6px}
+.calc-cx output small{font-size:.32em;color:var(--sub);font-weight:400}
+input[type=range]{width:100%;accent-color:var(--a);height:30px;margin:6px 0 18px}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.res div{background:var(--bg2);border:1px solid var(--borda);border-radius:14px;padding:14px}
+.res b{display:block;font:500 30px "Hanken Grotesk";background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.res span{font-size:13px;color:var(--sub)}
+/* serviços */
+.servs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
+.serv{background:var(--sup);border:1px solid var(--borda);border-radius:22px;padding:26px;position:relative;overflow:hidden}
+.serv::after{content:"";position:absolute;inset:auto -40px -60px auto;width:160px;height:160px;border-radius:50%;background:var(--c);opacity:.12;filter:blur(30px)}
+.serv .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 16%,transparent);margin-bottom:16px}
+.serv .ic svg{width:24px;height:24px}
+.serv p{color:var(--sub);font-size:15px;margin-top:8px}
+.serv.dest{grid-column:1/-1;border-color:#4F8DF855;background:linear-gradient(135deg,#151A26,#141c2e)}
+.tag{display:inline-block;font:600 11.5px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--y);margin-bottom:8px}
+/* como começa */
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px;counter-reset:p}
+.ps{border-top:2px solid var(--borda);padding-top:20px;position:relative}
+.ps::before{counter-increment:p;content:counter(p);font:300 46px/1 "Hanken Grotesk";background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;margin-bottom:12px}
+.ps p{color:var(--sub);font-size:15px;margin-top:8px}
+/* carta */
+.carta{max-width:760px;margin:0 auto;background:var(--sup);border:1px solid var(--borda);border-radius:28px;padding:clamp(26px,4vw,48px);position:relative}
+.carta::before{content:"";position:absolute;inset:-1px;border-radius:28px;padding:1px;background:var(--grad);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;pointer-events:none}
+.carta .quem{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.carta .quem .av{width:54px;height:54px;border-radius:50%;background:var(--grad);display:grid;place-items:center;font:700 22px "Hanken Grotesk";color:#0B0E14}
+.carta .quem b{display:block;font:600 19px "Hanken Grotesk"}
+.carta .quem span{color:var(--sub);font-size:14px}
+.carta p{font-size:17px;line-height:1.7;color:#cfd4e3;margin-bottom:16px}
+.carta p strong{color:var(--ink)}
+.carta .acoes{margin-top:26px}
+footer{padding:28px max(5vw,18px);color:var(--fraco);font-size:13.5px;text-align:center;border-top:1px solid #ffffff0d}
+/* entrada suave */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.vis{opacity:1;transform:none}
+@media (max-width:820px){
+  .palco{grid-template-columns:1fr}
+  .cel{height:440px}
+  .pc{height:auto;min-height:300px}
+  .niveis,.passos,.servs,.calc{grid-template-columns:1fr}
+  .serv.dest{grid-column:auto}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="luz"></div>
+<main>
+
+<section class="band hero" id="topo">
+  <div class="wrap">
+    <div class="marca"><svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="gm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7BFF"/><stop offset=".55" stop-color="#4F8DF8"/><stop offset="1" stop-color="#22D3B0"/></linearGradient></defs><path d="M 322 168 A 124 124 0 1 0 322 344" fill="none" stroke="url(#gm)" stroke-width="66" stroke-linecap="round"/><circle cx="376" cy="256" r="34" fill="#FFE27A"/></svg><span>colabor<em>.ia</em></span></div>
+    <div class="ola"><span class="av">P</span><span>Prazer, eu sou o <b>Pedro</b>, fundador da Colabor.ia</span></div>
+    <h1>E se a sua empresa tivesse alguém que faz <span class="troca" id="troca">a planilha</span><br><em class="g">no minuto em que você pede?</em></h1>
+    <p class="lead">A gente coloca um colaborador de inteligência artificial no computador da sua empresa. Você pede de perto ou pelo celular, de qualquer lugar, e ele faz: abre os arquivos, entra nos sistemas, confere os números e te devolve pronto.</p>
+    <div class="acoes"><a class="btn pri" href="#ver">Ver funcionando no meu ramo</a><a class="btn sec zap" href="#" target="_blank" rel="noopener">Falar comigo</a></div>
+  </div>
+  <a class="desce" href="#ver"><i></i>role</a>
+</section>
+
+<section class="band" id="ver" style="background:var(--bg2)">
+  <div class="wrap">
+    <span class="kick rv">Toque e veja</span>
+    <h2 class="rv">Escolha o seu ramo.<br>Veja o pedido virar entrega.</h2>
+    <div class="ramos rv" id="ramos" role="group" aria-label="Escolha o seu ramo"></div>
+    <div class="palco rv">
+      <div class="cel" aria-label="Celular do dono">
+        <div class="cel-top"><div class="ava">C</div><div><b>Colabor.ia</b><small>computador da empresa · online</small></div></div>
+        <div class="chat" id="chat"></div>
+      </div>
+      <div class="pc" aria-label="Computador da empresa">
+        <div class="pc-barra"><span class="pts"><i></i><i></i><i></i></span><b>Computador da empresa</b><span style="margin-left:auto" id="relogio">07:42</span></div>
+        <div class="pc-corpo">
+          <h4>Enquanto você está na rua, ele está fazendo:</h4>
+          <div id="passos" style="display:grid;gap:12px"></div>
+          <div class="entrega" id="entrega"><b>Entregue</b><span id="entrega-txt"></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="tempo"><span>Exemplos com dados fictícios. No seu caso, ele usa as suas pastas e os seus sistemas.</span><button type="button" id="denovo">Ver de novo</button></div>
+  </div>
+</section>
+
+<section class="band" id="escada">
+  <div class="wrap">
+    <span class="kick rv">Do simples ao que parecia impossível</span>
+    <h2 class="rv">Não tem lista fechada.<br>Se acontece no computador, <em class="g">ele resolve.</em></h2>
+    <p class="lead rv">E o que ainda não sabe, aprende. Cada coisa que ele aprende vira memória da sua empresa: a segunda vez sai mais rápida que a primeira. Toque nos cartões.</p>
+    <div class="niveis">
+      <div class="nivel rv" tabindex="0"><div class="med"><i class="on"></i><i></i><i></i></div><h3>O dia a dia</h3><p class="r">O que levava 15 minutos sai em segundos.</p>
+        <ul><li>quanto vendemos ontem?</li><li>acha o contrato do fornecedor X</li><li>resume esse documento de 40 páginas</li><li>quem me mandou mensagem hoje?</li></ul><span class="mais">toque para ver exemplos ↓</span></div>
+      <div class="nivel rv" tabindex="0"><div class="med"><i class="on"></i><i class="on"></i><i></i></div><h3>O trabalho de horas</h3><p class="r">Uma tarde inteira vira um pedido.</p>
+        <ul><li>fecha o caixa do mês e me mostra onde gastamos mais</li><li>baixa os boletos no site do banco e organiza por vencimento</li><li>compara os orçamentos dos 3 fornecedores</li><li>monta a proposta desse cliente no nosso modelo</li></ul><span class="mais">toque para ver exemplos ↓</span></div>
+      <div class="nivel rv" tabindex="0"><div class="med"><i class="on"></i><i class="on"></i><i class="on"></i></div><h3>O que parecia impossível</h3><p class="r">Coisa que pediria programador ou consultor.</p>
+        <ul><li>cria um controle de estoque com alerta quando estiver acabando</li><li>todo dia às 8h me manda no celular o que precisa da minha atenção</li><li>analisa o último ano e me diz quais clientes estão sumindo</li><li>simula o lucro se eu mudar os preços</li></ul><span class="mais">toque para ver exemplos ↓</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="conta" style="background:var(--bg2)">
+  <div class="wrap calc">
+    <div>
+      <span class="kick rv">Faz a conta</span>
+      <h2 class="rv">Quanto do seu tempo vai embora no computador?</h2>
+      <p class="lead rv">Planilha, relatório, conferência, documento, sistema, mensagem respondida no fim do dia. Arraste e veja quanto isso vira no ano. É esse tempo que a gente quer devolver pra você e pro seu time.</p>
+    </div>
+    <div class="calc-cx rv">
+      <label for="horas">Horas por semana em tarefas de computador repetitivas</label>
+      <output id="h-out">10 <small>h por semana</small></output>
+      <input type="range" id="horas" min="1" max="40" value="10" aria-label="Horas por semana">
+      <div class="res">
+        <div><b id="r-mes">43 h</b><span>por mês</span></div>
+        <div><b id="r-ano">65 dias</b><span>de trabalho por ano</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="servicos">
+  <div class="wrap">
+    <span class="kick rv">O que a Colabor.ia faz</span>
+    <h2 class="rv">Inteligência artificial que trabalha<br>de verdade na sua empresa.</h2>
+    <div class="servs">
+      <div class="serv dest rv" style="--c:#4F8DF8"><span class="tag">Carro-chefe</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#4F8DF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Colabor.ia Agente: o colaborador no seu computador</h3><p>Instalado no computador da empresa, faz planilha, relatório, documento, PDF, entra em site de banco, portal e sistema interno. Você comanda de perto ou pelo celular, e ele só envia ou apaga alguma coisa com a sua confirmação.</p></div>
+      <div class="serv rv" style="--c:#22D3B0"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#22D3B0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 10h6M9 13h4"/></svg></div><h3>Atendimento automático no WhatsApp</h3><p>Responde cliente a qualquer hora, qualifica, agenda, tira dúvida e passa pra sua equipe só quando precisa de gente.</p></div>
+      <div class="serv rv" style="--c:#8B7BFF"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#8B7BFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div><h3>Automações e robôs sob medida</h3><p>Aquele processo manual que trava a operação: lançamento, conferência, cópia de um sistema pro outro. A gente automatiza.</p></div>
+      <div class="serv rv" style="--c:#FFE27A"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#FFE27A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Sistemas, CRMs e painéis</h3><p>Controle de clientes, funil de vendas, painel com os números que importam, do jeito que a sua empresa funciona.</p></div>
+      <div class="serv rv" style="--c:#F472B6"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F472B6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>Sites que vendem</h3><p>Site interativo, rápido e bonito no celular, com o botão certo levando o cliente direto pro seu WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="comeca" style="background:var(--bg2)">
+  <div class="wrap">
+    <span class="kick rv">Como começa</span>
+    <h2 class="rv">Você não precisa entender de tecnologia.<br>Essa parte é com a gente.</h2>
+    <div class="passos">
+      <div class="ps rv"><h3>Uma conversa sobre a sua rotina</h3><p>Entendo o que mais toma tempo na sua operação e o que dá pra tirar das suas costas logo na primeira semana.</p></div>
+      <div class="ps rv"><h3>Instalação e ajuste</h3><p>Instalamos, conectamos ao seu celular, ensinamos as regras da casa e deixamos as tarefas do dia a dia prontas.</p></div>
+      <div class="ps rv"><h3>Acompanhamento de perto</h3><p>Ele melhora com o uso. Precisou de algo novo, a gente cria. Você fala com pessoas, não com robô de suporte.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pedro">
+  <div class="carta rv">
+    <div class="quem"><span class="av">P</span><div><b>Pedro</b><span>Fundador da Colabor.ia · Varginha-MG</span></div></div>
+    <p>Tudo bem? Meu nome é Pedro, sou fundador da <strong>Colabor.ia</strong>, uma empresa de Varginha-MG que coloca inteligência artificial pra trabalhar de verdade dentro das empresas.</p>
+    <p>O nosso principal produto é um <strong>colaborador de IA instalado no computador da empresa</strong>. O dono ou a equipe pede o que precisa, de perto ou pelo celular, e ele executa: monta planilha, fecha relatório, lê e escreve documentos, entra no site do banco e nos sistemas, organiza arquivos, responde o que chegou. Ele aprende a rotina da casa e fica melhor a cada semana.</p>
+    <p>Também fazemos <strong>atendimento automático no WhatsApp</strong>, <strong>automações sob medida</strong>, <strong>sistemas e CRMs</strong> e <strong>sites</strong>.</p>
+    <p>Se você sente que você ou o seu time perdem horas em tarefa repetitiva de computador, me chama. Em uma conversa rápida eu mostro, com exemplos do seu ramo, o que dá pra automatizar já na primeira semana.</p>
+    <div class="acoes"><a class="btn pri zap" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg>Chamar o Pedro no WhatsApp</a><a class="btn sec" href="https://phedroluccas15-del.github.io/colaboria/" target="_blank" rel="noopener">Conhecer o site completo</a></div>
+  </div>
+</section>
+
+</main>
+<footer>Colabor.ia · Varginha-MG · WhatsApp (35) 99710-4614</footer>
+
+<script>
+{
+const WHATS = '5535997104614';
+const MSG = 'Oi Pedro! Vi a sua apresentação no grupo do G4 e quero entender o que a Colabor.ia faria na minha empresa.';
+document.querySelectorAll('.zap').forEach(a => { a.href = 'https://wa.me/' + WHATS + '?text=' + encodeURIComponent(MSG); });
+
+/* palavra que troca no título */
+const palavras = ['a planilha','o relatório','a proposta','o fechamento','a cobrança','a conferência'];
+const tr = document.getElementById('troca'); let pi = 0;
+setInterval(() => { pi = (pi + 1) % palavras.length; tr.textContent = palavras[pi]; }, 2200);
+
+/* luz que segue o dedo / mouse */
+const luz = document.getElementById('luz');
+const mexe = (x, y) => { luz.style.setProperty('--mx', x + 'px'); luz.style.setProperty('--my', y + 'px'); };
+addEventListener('pointermove', e => mexe(e.clientX, e.clientY), {passive:true});
+
+/* simulador por ramo */
+const R = [
+  {n:'Indústria', e:'🏭', h:'07:42', ped:'fecha o ponto da semana e me diz quem fez hora extra',
+   ok:'Recebido. Abrindo o sistema de ponto.',
+   p:['Entrando no sistema de ponto','Baixando as marcações dos 42 funcionários','Cruzando com a escala de cada setor','Montando a planilha de horas extras'],
+   r:'Ponto fechado ✅\n42 funcionários conferidos.\n6 com hora extra, 31h no total.\nMaior: Carlos (produção), 9h.\n\nPlanilha salva em RH › Ponto › semana-49.xlsx',
+   f:'Planilha de horas extras da semana, com total por pessoa e por setor.'},
+  {n:'Loja e varejo', e:'🛍️', h:'08:15', ped:'quanto vendemos ontem e o que está acabando no estoque?',
+   ok:'Recebido. Conferindo o caixa e o estoque.',
+   p:['Lendo o relatório de vendas de ontem','Comparando com a mesma data do mês passado','Conferindo o estoque produto a produto','Separando o que precisa de reposição'],
+   r:'Ontem: R$ 8.940 em 67 vendas (+12% vs. mês passado).\n\nAcabando:\n1. Garrafa térmica 1L: 3 un.\n2. Jogo de panelas: 2 un.\n3. Toalha banho: 5 un.\n\nQuer que eu monte o pedido pro fornecedor?',
+   f:'Resumo de vendas + lista de reposição pronta pra virar pedido.'},
+  {n:'Financeira e crédito', e:'💳', h:'09:03', ped:'baixa os contratos pagos hoje no portal do banco e atualiza a planilha de comissões',
+   ok:'Recebido. Entrando no portal.',
+   p:['Entrando no portal do banco','Filtrando os contratos pagos hoje','Lançando na planilha de comissões','Conferindo o total com o extrato'],
+   r:'14 contratos pagos hoje ✅\nR$ 186.400 liberados.\nComissão do dia: R$ 5.592.\n\nPlanilha atualizada e conferida com o extrato. Nenhuma divergência.',
+   f:'Planilha de comissões atualizada e batida com o portal.'},
+  {n:'Clínica e serviços', e:'🩺', h:'17:20', ped:'quem tem horário amanhã e ainda não confirmou?',
+   ok:'Recebido. Olhando a agenda de amanhã.',
+   p:['Abrindo a agenda de amanhã','Conferindo as confirmações recebidas','Separando quem ainda não respondeu','Preparando a mensagem de confirmação'],
+   r:'Amanhã: 18 horários.\n4 ainda não confirmaram:\n• 08:00 Mariana S.\n• 10:30 João P.\n• 14:00 Fernanda L.\n• 16:30 Ricardo M.\n\nPreparei a mensagem. Só envio se você confirmar.',
+   f:'Lista de pendentes + mensagem pronta, esperando o seu OK.'},
+  {n:'Escritório e contabilidade', e:'📁', h:'10:48', ped:'separa as notas de novembro dos 12 clientes e me diz quem não mandou',
+   ok:'Recebido. Varrendo as pastas dos clientes.',
+   p:['Abrindo a pasta de cada cliente','Lendo as notas fiscais de novembro','Organizando por cliente em pastas novas','Conferindo quem está faltando'],
+   r:'Notas de novembro organizadas ✅\n10 de 12 clientes completos (231 notas).\n\nFaltando:\n• Padaria Trigo Bom\n• Auto Peças Sul\n\nQuer que eu escreva a cobrança pros dois?',
+   f:'Pastas por cliente organizadas + quem falta, sem abrir um arquivo na mão.'}
+];
+const ramos = document.getElementById('ramos'), chat = document.getElementById('chat'), passos = document.getElementById('passos'),
+      ent = document.getElementById('entrega'), entT = document.getElementById('entrega-txt'), rel = document.getElementById('relogio');
+let timers = [], atual = 0;
+const limpa = () => { timers.forEach(clearTimeout); timers = []; };
+const depois = (ms, fn) => timers.push(setTimeout(fn, ms));
+const msg = (cls, html, h) => { const d = document.createElement('div'); d.className = 'msg ' + cls; d.innerHTML = html + '<small>' + h + '</small>'; chat.appendChild(d); while (chat.children.length > 6) chat.firstChild.remove(); return d; };
+const somaMin = (h, m) => { let [a, b] = h.split(':').map(Number); b += m; a += Math.floor(b / 60); b %= 60; return String(a).padStart(2,'0') + ':' + String(b).padStart(2,'0'); };
+function roda(i) {
+  limpa(); atual = i;
+  [...ramos.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i));
+  const c = R[i]; chat.innerHTML = ''; passos.innerHTML = ''; ent.classList.remove('on'); rel.textContent = c.h;
+  c.p.forEach(t => { const d = document.createElement('div'); d.className = 'passo'; d.innerHTML = '<i></i><span>' + t + '</span>'; passos.appendChild(d); });
+  depois(400, () => msg('eu', c.ped, c.h));
+  depois(1300, () => msg('ag', '<b>Colabor.ia</b>\n' + c.ok, c.h));
+  let t = 1900;
+  c.p.forEach((_, k) => {
+    depois(t, () => passos.children[k].className = 'passo vai');
+    t += 1100;
+    depois(t, () => { passos.children[k].className = 'passo ok'; rel.textContent = somaMin(c.h, k + 1); });
+  });
+  let dig; depois(t - 600, () => { dig = document.createElement('div'); dig.className = 'digit'; dig.innerHTML = '<i></i><i></i><i></i>'; chat.appendChild(dig); });
+  depois(t + 500, () => { dig && dig.remove(); msg('ag', '<b>Colabor.ia</b>\n' + c.r, somaMin(c.h, c.p.length)); entT.textContent = c.f; ent.classList.add('on'); });
+  depois(t + 7500, () => roda((i + 1) % R.length));
+}
+R.forEach((c, i) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'ramo'; b.innerHTML = '<span>' + c.e + '</span>' + c.n; b.onclick = () => roda(i); ramos.appendChild(b); });
+document.getElementById('denovo').onclick = () => roda(atual);
+let comecou = false;
+new IntersectionObserver(es => { if (es[0].isIntersecting && !comecou) { comecou = true; roda(0); } }, {threshold:.3}).observe(document.querySelector('.palco'));
+
+/* cartões que abrem */
+document.querySelectorAll('.nivel').forEach(n => { const t = () => n.classList.toggle('aberto'); n.onclick = t; n.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t(); } }; });
+
+/* calculadora */
+const hs = document.getElementById('horas');
+const calc = () => { const h = +hs.value; document.getElementById('h-out').innerHTML = h + ' <small>h por semana</small>'; document.getElementById('r-mes').textContent = Math.round(h * 4.33) + ' h'; document.getElementById('r-ano').textContent = Math.round(h * 52 / 8) + ' dias'; };
+hs.oninput = calc; calc();
+
+/* entrada suave */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), {threshold:.12});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
